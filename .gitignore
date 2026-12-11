@@ -1,0 +1,9 @@
+*.class
+target/
+out/
+*.db
+*.db-*
+.env
+.env.*
+*.log
+__pycache__/
